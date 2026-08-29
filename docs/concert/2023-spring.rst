@@ -5,6 +5,6 @@
    :scale: 50 %
    :alt: 2023 年春季音乐会合照
 
-.. figure:: ../../assets/23Sp-pro-sp.jpg
+.. figure:: ../../assets/23Sp-pro-sp.JPG
    :scale: 50 %
    :alt: 2023 年春季音乐会宣传展架色彩艺术
